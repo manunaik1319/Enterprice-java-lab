@@ -1,4 +1,4 @@
-# Student Management API
+# Student Management
 
 A Spring Boot REST API for managing students and their courses. The project is
 an Enterprise Java Laboratory exercise and uses Spring Data JPA with MySQL for
